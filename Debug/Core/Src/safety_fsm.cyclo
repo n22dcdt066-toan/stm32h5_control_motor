@@ -1,0 +1,6 @@
+../Core/Src/safety_fsm.c:3:6:FSM_Init	1
+../Core/Src/safety_fsm.c:8:6:FSM_Update	5
+../Core/Src/safety_fsm.c:29:6:FSM_Feed_Watchdog	2
+../Core/Src/safety_fsm.c:37:6:FSM_Trigger_Fault	1
+../Core/Src/safety_fsm.c:41:6:FSM_Reset_Fault	2
+../Core/Src/safety_fsm.c:49:6:FSM_Is_Running	1

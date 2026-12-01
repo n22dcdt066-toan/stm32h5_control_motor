@@ -1,0 +1,4 @@
+../Core/Src/can_comm.c:18:19:CAN_Comm_Init	40	static
+../Core/Src/can_comm.c:54:6:CAN_Unpack_Master_Command	24	static
+../Core/Src/can_comm.c:72:19:CAN_Send_Feedback	104	static
+../Core/Src/can_comm.c:113:6:HAL_FDCAN_RxFifo0Callback	56	static

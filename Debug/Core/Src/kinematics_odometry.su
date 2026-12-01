@@ -1,0 +1,9 @@
+../Core/Src/kinematics_odometry.c:3:7:Wrap_Angle	16	static
+../Core/Src/kinematics_odometry.c:9:6:Odometry_Init	16	static
+../Core/Src/kinematics_odometry.c:23:6:Odometry_Set_Calibration	32	static
+../Core/Src/kinematics_odometry.c:36:6:Kinematics_Inverse_Eff	48	static
+../Core/Src/kinematics_odometry.c:48:6:Kinematics_Inverse	32	static
+../Core/Src/kinematics_odometry.c:52:6:Odometry_Update	72	static
+../Core/Src/kinematics_odometry.c:80:6:Encoder_Update_16bit	32	static
+../Core/Src/kinematics_odometry.c:87:6:Encoder_Update_32bit	32	static
+../Core/Src/kinematics_odometry.c:94:6:Encoder_Update	32	static

@@ -1,0 +1,7 @@
+../Core/Src/uart_comm.c:4:13:float_to_bytes	16	static
+../Core/Src/uart_comm.c:8:14:bytes_to_float	24	static
+../Core/Src/uart_comm.c:14:13:uint32_to_bytes	16	static
+../Core/Src/uart_comm.c:18:13:int32_to_bytes	16	static
+../Core/Src/uart_comm.c:22:10:Calculate_CRC16	24	static
+../Core/Src/uart_comm.c:37:6:Unpack_Master_Command	24	static
+../Core/Src/uart_comm.c:61:6:Pack_Robot_Feedback	24	static

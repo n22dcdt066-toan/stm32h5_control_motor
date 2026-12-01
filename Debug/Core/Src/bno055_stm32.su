@@ -1,0 +1,9 @@
+../Core/Src/bno055_stm32.c:23:6:bno055_assignI2C	16	static
+../Core/Src/bno055_stm32.c:27:6:bno055_setI2CAddress	16	static
+../Core/Src/bno055_stm32.c:31:9:bno055_getI2CAddress	4	static
+../Core/Src/bno055_stm32.c:35:6:bno055_delay	16	static
+../Core/Src/bno055_stm32.c:48:13:bno055_bus_delay	16	static,ignoring_inline_asm
+../Core/Src/bno055_stm32.c:55:6:bno055_recoverI2C	32	static
+../Core/Src/bno055_stm32.c:121:6:bno055_writeData	40	static
+../Core/Src/bno055_stm32.c:136:6:bno055_readData	48	static
+../Core/Src/bno055_stm32.c:157:9:bno055_init_IMU	48	static

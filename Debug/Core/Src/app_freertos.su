@@ -1,0 +1,8 @@
+../Core/Src/app_freertos.c:81:14:Apply_Deadband_Comp	32	static
+../Core/Src/app_freertos.c:132:6:MX_FREERTOS_Init	16	static
+../Core/Src/app_freertos.c:209:6:StartControlTask	184	static
+../Core/Src/app_freertos.c:587:6:StartSafetyTask	24	static
+../Core/Src/app_freertos.c:625:6:StartCommTask	48	static
+../Core/Src/app_freertos.c:748:6:HAL_UARTEx_RxEventCallback	24	static
+../Core/Src/app_freertos.c:768:6:HAL_UART_TxCpltCallback	16	static
+../Core/Src/app_freertos.c:774:6:HAL_UART_ErrorCallback	16	static
